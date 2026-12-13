@@ -1,0 +1,16 @@
+{
+  "name": "ppdb-sd-negeri-klumprit-04",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portal Penerimaan Peserta Didik Baru SD Negeri Klumprit 04",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^2.0.2",
+    "pg": "^8.23.1",
+    "sql.js": "^1.13.0"
+  }
+}
